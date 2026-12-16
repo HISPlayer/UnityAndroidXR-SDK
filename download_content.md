@@ -9,7 +9,7 @@ If you received a license key from HISPlayer, input the license key through the 
 
 ### Script
 
-Please check the `Assets/HISPlayerOpenXRSample/Scripts/Sample/HISPlayerDownloadSample.cs` script. The script must inherit from `HISPlayerDownloadManager`. It is also necessary to add the `using HISPlayerAPI;` dependency.
+Please check the `Assets/HISPlayerAndroidXRSample/Scripts/Sample/HISPlayerDownloadSample.cs` script. The script must inherit from `HISPlayerDownloadManager`. It is also necessary to add the `using HISPlayerAPI;` dependency.
 
 ```csharp
 using System;
